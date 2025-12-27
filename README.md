@@ -1,50 +1,38 @@
 # Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# Daily Focus App 🎯
 
-## Get started
+A minimalist productivity application built with **React Native** and **Expo**. This app helps users focus on their most important task of the day.
 
-1. Install dependencies
+##  Features
+* **Single Task Focus:** Limits input to one main goal per day to reduce cognitive load.
+* **Persistent Storage:** Uses `AsyncStorage` to save tasks locally, ensuring data remains safe even if the app is closed or the phone is restarted.
+* **History Tracking:** Automatically archives completed tasks into a "Past Victories" list.
+* **Cross-Platform:** Runs seamlessly on both iOS and Android.
 
-   ```bash
-   npm install
-   ```
+## 🛠 Tech Stack
+* **Framework:** React Native (via Expo)
+* **Language:** JavaScript / TypeScript
+* **Storage:** Async Storage
+* **Build Tool:** EAS (Expo Application Services)
 
-2. Start the app
+## 🚀 How to Run Locally
 
-   ```bash
-   npx expo start
-   ```
+1.  **Clone the repository**
+    ```bash
+    git clone [https://github.com/siah2209/daily-focus.git](https://github.com/siah2209/daily-focus.git)
+    cd daily-focus
+    ```
 
-In the output, you'll find options to open the app in a
+2.  **Install Dependencies**
+    ```bash
+    npm install
+    ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+3.  **Start the App**
+    ```bash
+    npx expo start
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+4.  **Run on Device**
+    * Scan the QR code with the **Expo Go** app (Android) or Camera (iOS).
