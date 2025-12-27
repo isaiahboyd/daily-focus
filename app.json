@@ -1,10 +1,11 @@
 {
   "expo": {
-    "name": "daily-focus",
-    "slug": "daily-focus",
+    "name": "My daily focus",
+    "owner": "sparkplug",
+    "slug": "my-daily-focus",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/luffy.png",
     "scheme": "dailyfocus",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -12,14 +13,16 @@
       "supportsTablet": true
     },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      "android": {
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/images/luffy.png",
+          "backgroundColor": "#ffffff"
+        },
+        "package": "com.yourname.dailyfocus"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.siah2209.mydailyfocus"
     },
     "web": {
       "output": "static",
@@ -30,7 +33,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/luffy.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff",
@@ -43,6 +46,18 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "33c95ff8-4c7f-44a9-8708-4c44073bbe91"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/33c95ff8-4c7f-44a9-8708-4c44073bbe91"
     }
   }
 }
